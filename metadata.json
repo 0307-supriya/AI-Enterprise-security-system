@@ -1,0 +1,6 @@
+{
+  "name": "SecureAI",
+  "description": "AI Enterprise Data Security System with Hindsight Memory for Nexora Technologies — a simulated educational prototype featuring 10 core security modules, Nexora AI assistant, and real Hindsight retain/recall/reflect integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
